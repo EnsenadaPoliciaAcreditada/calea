@@ -589,6 +589,44 @@
   text-underline-offset: 2px;
 }
 
+/* ---- Video institucional CALEA Ensenada (bajo el aviso de comentario público) ---- */
+.video-card {
+  position: relative;
+  width: 100%;
+  max-width: 44rem;
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border: 1px solid rgba(217, 188, 111, 0.35);
+  box-shadow: var(--shadow-lg), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.video-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: var(--gradient-gold);
+  border-radius: 0 0 2px 2px;
+  z-index: 1;
+}
+
+.video-card-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #000;
+}
+
+.video-card video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
 .countdown.is-done .countdown-units,
 .countdown.is-done .countdown-progress,
 .countdown.is-done .countdown-kicker {
